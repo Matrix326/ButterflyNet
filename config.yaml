@@ -1,0 +1,50 @@
+# 配置文件
+
+paths:
+  logs_dir: 'logs'          # 日志目录
+  ckpt_dir: 'checkpoints'  # 模型检查点目录
+  outputs_dir: 'outputs'   # 输出结果目录
+
+# 模型
+model:
+  num_classes: 50            # 分类数量
+  input_channels: 3          # 输入通道数
+  dropout: 0.5               # Dropout概率
+
+# 训练超参数
+train:
+  epochs: 50                 # 训练轮数
+  learning_rate: 0.001       # 学习率
+  weight_decay: 1e-4         # 权重衰减
+  optimizer: "adam"          # "adam" 或 "sgd"
+  momentum: 0.9              # 仅对 SGD 有效
+  step_size: 10              # 学习率衰减步长
+  gamma: 0.1                 # 学习率衰减系数
+  patience: 10                # 提前停止容忍度
+
+# 数据参数
+data:
+data:
+  root: "./ButterflyClassificationDataset/ButterflyClassificationDataset"
+  input_size: 180            # 输入图像大小
+  train_ratio: 0.7           # 训练集比例
+  val_ratio: 0.3             # 验证集比例  
+  test_ratio: 0.1            # 测试集比例
+  batch_size: 16             # 批量大小
+  num_workers: 4             # 数据加载线程数 
+  mean: [0.485, 0.456, 0.406] # 归一化均值
+  std: [0.229, 0.224, 0.225]  # 归一化标准差
+  augmentation: 
+    hflip: true              # 随机水平翻转
+    rotation: 15             # 随机旋转角度
+    color_jitter: false      # 颜色抖动  
+  preprocessed_out: "pre_data"   # 预处理输出根目录（pre_data）
+  augment_times: 2               # 对训练集中每张原图生成多少张增强图
+
+# CAM可视化参数
+cam:
+  target_layer: "last_conv"  # 最后一个卷积层
+  num_images: 20             # 生成CAM的图像数量
+
+# 随机数种子
+seed: 42                     # 固定随机数种子以确保可复现性
