@@ -1,0 +1,56 @@
+                     precision    recall  f1-score   support
+
+             adonis       0.80      0.94      0.86        17
+     american snoot       0.86      0.95      0.90        19
+              an 88       1.00      0.94      0.97        16
+     banded peacock       1.00      0.76      0.87        17
+      beckers white       1.00      0.76      0.86        21
+   black hairstreak       0.93      0.88      0.90        16
+      cabbage white       0.82      0.88      0.85        16
+           chestnut       0.93      0.81      0.87        16
+ clodius parnassian       0.86      0.86      0.86        14
+    clouded sulphur       0.59      0.76      0.67        17
+        copper tail       1.00      0.72      0.84        25
+            crecent       1.00      0.92      0.96        12
+      crimson patch       1.00      1.00      1.00        18
+       eastern coma       0.77      0.56      0.65        18
+        gold banded       1.00      0.89      0.94        19
+       great eggfly       0.94      0.80      0.86        20
+    grey hairstreak       0.80      0.89      0.84        18
+      indra swallow       0.95      0.90      0.93        21
+              julia       0.91      1.00      0.95        21
+       large marble       0.67      0.86      0.75        14
+          malachite       1.00      0.95      0.97        19
+   mangrove skipper       0.83      0.94      0.88        16
+          metalmark       0.94      0.85      0.89        20
+            monarch       1.00      1.00      1.00        14
+      morning cloak       0.94      1.00      0.97        16
+     orange oakleaf       0.70      0.78      0.74        18
+         orange tip       1.00      0.88      0.93        16
+    orchard swallow       0.92      0.86      0.89        14
+       painted lady       1.00      1.00      1.00        20
+         paper kite       0.88      0.94      0.91        16
+            peacock       1.00      0.94      0.97        18
+         pine white       0.94      0.94      0.94        18
+   pipevine swallow       0.94      0.88      0.91        17
+  purple hairstreak       0.65      0.85      0.74        20
+      question mark       0.78      0.90      0.84        20
+        red admiral       1.00      0.88      0.94        17
+ red spotted purple       0.94      1.00      0.97        17
+     scarce swallow       0.96      0.96      0.96        26
+silver spot skipper       0.68      0.88      0.77        17
+     sixspot burnet       0.94      0.89      0.91        18
+            skipper       0.88      0.92      0.90        25
+          sootywing       0.78      0.91      0.84        23
+   southern dogface       0.71      0.59      0.65        17
+     straited queen       1.00      1.00      1.00        17
+ two barred flasher       0.93      0.93      0.93        15
+             ulyses       0.86      0.92      0.89        13
+            viceroy       1.00      1.00      1.00        16
+         wood satyr       1.00      0.95      0.97        19
+yellow swallow tail       0.89      0.89      0.89        19
+    zebra long wing       0.95      1.00      0.98        20
+
+           accuracy                           0.89       896
+          macro avg       0.90      0.89      0.89       896
+       weighted avg       0.90      0.89      0.89       896
